@@ -1,14 +1,12 @@
-# Halo, saya Imam 👋
+# imvion
 
-Siswa **SMK Negeri 1 Petarukan**, kelas **XI TO 3 (Teknik Otomotif)**. Di luar bengkel dan kelas, saya aktif di **PMR** sebagai Seksi Bidang Pers — urusan dokumentasi dan publikasi kegiatan.
+Membangun bot otomasi dan situs statis yang benar-benar kepakai.
 
-Saya suka membangun hal-hal kecil yang benar-benar kepakai: bot otomatis, situs statis, dan alat bantu sehari-hari. Belajarnya otodidak, modal penasaran dan dokumentasi.
+## Proyek
 
-## Yang sedang saya kerjakan
-
-- **[imvion](https://github.com/Imz-id/imvion)** — portal pribadi berisi dokumentasi dan kumpulan tools yang sering saya pakai. Live di [imz-id.github.io/imvion](https://imz-id.github.io/imvion), dibangun dengan HTML/CSS/JS murni dan GitHub Pages.
-- **yt-drive-bot** *(privat)* — bot Python yang jalan sendiri di GitHub Actions: memantau channel YouTube, mengunduh video baru, lalu menyimpannya ke Google Drive sebagai arsip pribadi.
-- **[My-Web-Project](https://github.com/Imz-id/My-Web-Project)** — website statis pertama saya, tempat semuanya mulai.
+- **[imvion](https://github.com/Imz-id/imvion)** — portal dokumentasi & tools. Live di [imz-id.github.io/imvion](https://imz-id.github.io/imvion)
+- **yt-drive-bot** *(privat)* — bot otomasi Python di GitHub Actions
+- **[My-Web-Project](https://github.com/Imz-id/My-Web-Project)** — situs statis pertama
 
 ## Tech stack
 
@@ -18,10 +16,6 @@ Saya suka membangun hal-hal kecil yang benar-benar kepakai: bot otomatis, situs 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
-
-## Di luar coding
-
-Nonton Timothy Ronald, GadgetIn, dan Youtuber Cupu; dengar Hearts2Hearts; maraton drakor dan dracin sejarah. Prinsip backup data: 3-2-1-1-0, karena yang penting jangan sampai hilang.
 
 ## Kontak
 
