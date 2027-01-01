@@ -17,7 +17,13 @@ Membangun bot otomasi dan situs statis yang benar-benar kepakai.
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
 
-## Kontak
+## Situs statis
 
-- Instagram: [@imammachmd](https://instagram.com/imammachmd)
-- YouTube: [@imammachmd](https://www.youtube.com/@imammachmd)
+**[IMVION](https://imz-id.github.io/imvion/)** — portal dokumentasi dan kumpulan tools dalam satu tempat.
+
+- **Home** — akses cepat ke dokumentasi dan tools
+- **Dokumentasi** — catatan dan tutorial, bisa dicari dan difilter per kategori
+- **Tools** — kumpulan website yang sering dipakai, tinggal klik
+- **About** — tentang situs ini
+
+Dibangun dengan HTML, CSS, dan JavaScript murni, di-hosting di GitHub Pages, dengan mode terang/gelap dan tampilan responsif.
